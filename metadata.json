@@ -1,0 +1,6 @@
+{
+  "name": "Urban Flood Nowcast",
+  "description": "Street-level 0–3 hour urban flood prediction, SWMM runoff modeling, XGBoost risk classification, and GIS-enabled safe routing prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

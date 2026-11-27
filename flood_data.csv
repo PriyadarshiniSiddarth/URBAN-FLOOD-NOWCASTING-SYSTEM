@@ -1,0 +1,21 @@
+id,date,event,rainfall_mm_hr,water_level_cm,elevation_m,drainage_capacity_mm_hr,historical_flood,peak_depth_cm,flood_occurred,affected_zone
+1,2015-12-01,Deep Depression Event,142,88,4.2,65,1,48,1,Anna Salai - Saidapet
+2,2015-12-02,Severe Cyclonic Storm,185,112,3.8,60,1,64,1,T. Nagar Panagal Park
+3,2016-11-14,Northeast Monsoon Peak,54,38,8.5,80,0,12,0,Guindy Industrial Estate
+4,2017-11-03,Monsoon Squall Line,88,64,5.1,75,1,28,1,Anna Salai - Nandanam
+5,2018-10-22,Pre-Monsoon Shower,32,22,11.2,90,0,0,0,Alwarpet TTK Road
+6,2019-11-08,Localized Cloudburst,76,58,4.8,70,1,24,1,Mission Street Basin
+7,2020-11-25,Cyclone Nivar Inundation,128,82,4.1,65,1,42,1,Anna Salai - Guindy Jn
+8,2021-11-07,Flash Flood Pulse,115,74,5.3,70,1,36,1,Velachery Main Road
+9,2021-11-11,Depression Landfall,92,68,6.0,75,1,26,1,Beach Road - Foreshore
+10,2022-09-18,Convective Thunderstorm,45,30,9.0,85,0,5,0,Cathedral Road
+11,2022-11-12,Monsoon Active Phase,68,48,7.2,80,0,14,0,Sardar Patel Road
+12,2023-12-04,Cyclone Michaung Heavy Band,198,124,3.6,60,1,72,1,Anna Salai - Mount Road
+13,2023-12-05,Michaung Stagnant Runoff,140,96,4.0,65,1,52,1,T. Nagar Usman Road
+14,2024-10-15,Northeast Monsoon Ingress,82,62,5.5,75,1,22,1,Gandhi Mandapam Road
+15,2024-11-28,Coastal Surge & Downpour,105,76,4.5,70,1,34,1,Marina Foreshore Corridor
+16,2025-10-10,Monsoon Isolated Cells,42,28,8.1,85,0,0,0,Kotturpuram Ridge
+17,2025-11-04,Intense Rain Event,95,72,6.0,70,1,30,1,Anna Salai Hotspot
+18,2026-08-14,Pre-Monsoon Thunderhead,38,24,10.5,90,0,0,0,Guindy Tech Zone
+19,2026-09-02,Monsoon Early Pulse,74,52,6.8,80,1,18,0,Nelson Manickam Basin
+20,2026-09-10,Atmospheric Low Pressure,110,80,4.9,70,1,38,1,Anna Salai Commercial Strip
